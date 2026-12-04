@@ -611,13 +611,15 @@
    "tp": 3658.93895
   },
   {
+   "close_time": "2026-12-04 10:45:00",
    "entry": 3644.71885,
    "id": "XAUUSD-202612041015",
    "open_time": "2026-12-04 10:30:00",
+   "pnl": -2.0,
    "side": "BUY",
    "signal_time": "2026-12-04 10:15:00",
    "sl": 3642.71885,
-   "status": "OPEN",
+   "status": "SL",
    "structure": "down",
    "symbol": "XAUUSD",
    "tp": 3648.71885
