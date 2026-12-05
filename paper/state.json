@@ -1,7 +1,7 @@
 {
  "last_signal": {
   "EURUSD": "2026-11-29 22:30:00",
-  "XAUUSD": "2026-12-04 10:15:00"
+  "XAUUSD": "2026-12-05 01:30:00"
  },
  "trades": [
   {
@@ -623,6 +623,18 @@
    "structure": "down",
    "symbol": "XAUUSD",
    "tp": 3648.71885
+  },
+  {
+   "entry": 3790.43762,
+   "id": "XAUUSD-202612050130",
+   "open_time": "2026-12-05 01:45:00",
+   "side": "SELL",
+   "signal_time": "2026-12-05 01:30:00",
+   "sl": 3792.43762,
+   "status": "OPEN",
+   "structure": "up",
+   "symbol": "XAUUSD",
+   "tp": 3786.43762
   }
  ]
 }
