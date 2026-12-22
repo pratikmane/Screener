@@ -709,13 +709,15 @@
    "tp": 3658.31346
   },
   {
+   "close_time": "2026-12-22 10:15:00",
    "entry": 1.0699,
    "id": "EURUSD-202612220015",
    "open_time": "2026-12-22 00:30:00",
+   "pnl": -2.0,
    "side": "SELL",
    "signal_time": "2026-12-22 00:15:00",
    "sl": 1.0719,
-   "status": "OPEN",
+   "status": "SL",
    "structure": "up",
    "symbol": "EURUSD",
    "tp": 1.0659
