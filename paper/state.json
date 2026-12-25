@@ -765,13 +765,15 @@
    "tp": 3644.5329
   },
   {
+   "close_time": "2026-12-25 23:00:00",
    "entry": 1.07057,
    "id": "EURUSD-202612251900",
    "open_time": "2026-12-25 19:15:00",
+   "pnl": 4.0,
    "side": "BUY",
    "signal_time": "2026-12-25 19:00:00",
    "sl": 1.06857,
-   "status": "OPEN",
+   "status": "TP",
    "structure": "down",
    "symbol": "EURUSD",
    "tp": 1.07457
