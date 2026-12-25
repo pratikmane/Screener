@@ -1,6 +1,6 @@
 {
  "last_signal": {
-  "EURUSD": "2026-12-22 20:15:00",
+  "EURUSD": "2026-12-25 19:00:00",
   "XAUUSD": "2026-12-25 12:45:00"
  },
  "trades": [
@@ -751,16 +751,30 @@
    "tp": 1.06628
   },
   {
+   "close_time": "2026-12-25 15:30:00",
    "entry": 3640.5329,
    "id": "XAUUSD-202612251245",
    "open_time": "2026-12-25 13:00:00",
+   "pnl": -2.0,
    "side": "BUY",
    "signal_time": "2026-12-25 12:45:00",
    "sl": 3638.5329,
-   "status": "OPEN",
+   "status": "SL",
    "structure": "down",
    "symbol": "XAUUSD",
    "tp": 3644.5329
+  },
+  {
+   "entry": 1.07057,
+   "id": "EURUSD-202612251900",
+   "open_time": "2026-12-25 19:15:00",
+   "side": "BUY",
+   "signal_time": "2026-12-25 19:00:00",
+   "sl": 1.06857,
+   "status": "OPEN",
+   "structure": "down",
+   "symbol": "EURUSD",
+   "tp": 1.07457
   }
  ]
 }
